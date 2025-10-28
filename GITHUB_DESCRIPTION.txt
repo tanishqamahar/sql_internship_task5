@@ -1,0 +1,7 @@
+Repo name suggestion: ecommerce-mysql-project
+
+Short description:
+Small MySQL e-commerce schema with sample data and example JOIN queries — practice-ready for interviews.
+
+Longer description (README summary):
+A small MySQL e-commerce schema with sample data and example JOIN queries to practice SQL joins and database basics.
